@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2조 플레이리스트 - 매거진 에디션</title>
+
+    <style>
+        /* [필수 속성] 1. background: 흰색 종이 질감 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: 'serif', 'Noto Serif KR', 'Times New Roman';
+            padding: 50px 20px;
+            line-height: 1.3;
+        }
+
+        /* [필수 속성] 2. color: 흑백 대비와 실버 포인트 */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            border-top: 15px solid #000000;
+            border-bottom: 2px solid #000000;
+            padding: 30px 0;
+        }
+
+        .artist-name {
+            color: #000000;
+            font-weight: 900;
+            font-size: 1.5rem;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin: 10px 0;
+            letter-spacing: -2px;
+            line-height: 0.9;
+        }
+
+        .subtitle {
+            color: #555555;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #000000;
+            padding: 5px 15px;
+            display: inline-block;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        /* [필수 속성] 3. border: 이중 테두리와 두꺼운 실선 */
+        .lyrics-box {
+            background-color: #f2f2f2;
+            padding: 35px;
+            border: 5px double #000000;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .highlight {
+            color: #000000;
+            background-color: #c0c0c0;
+            /* 실버 포인트 컬러 */
+            padding: 0 10px;
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        /* [필수 속성] 4. list-style: 스퀘어 불릿 */
+        #charm-list {
+            list-style: square;
+            margin-left: 40px;
+            margin-bottom: 50px;
+            font-weight: 900;
+        }
+
+        #charm-list li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #c0c0c0;
+            padding-bottom: 5px;
+        }
+
+        #track-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 60px;
+        }
+
+        #track-table th,
+        #track-table td {
+            padding: 18px;
+            border: 2px solid #000000;
+            font-weight: 900;
+        }
+
+        #track-table thead th {
+            background-color: #000000;
+            color: #c0c0c0;
+        }
+
+        .listen-btn {
+            display: block;
+            width: 100%;
+            padding: 20px;
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .listen-btn:hover {
+            background-color: #c0c0c0;
+            color: #000000;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="album-header">
+        <p class="artist-name">2조 하이라이트</p>
+        <h1>VINTAGE<br>RECORDS</h1>
+        <p class="subtitle"></p>
+    </header>
+
+    <section class="lyrics-section">
+        <h2>🎵 킬링 파트 가사</h2>
+        <div class="lyrics-box">
+            <p>I loved you dangerously</p>
+            <p class="highlight">Gotta confess, I loved you dangerously</p>
+            <p>’Cause I knew that we were bound to end.</p>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>✨ 2조의 선곡 포인트</h2>
+        <ul id="charm-list">
+            <li>클래식한 감성과 트렌디한 팝의 완벽한 조화</li>
+            <li>그리움과 열정을 동시에 담은 서사적인 리스트</li>
+            <li>전 세계를 사로잡은 아티스트들의 대표곡 구성</li>
+        </ul>
+    </section>
+
+    <section class="track-section">
+        <h2>🎧 2조 추천 플레이리스트</h2>
+        <table id="track-table">
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>아티스트 - 곡 제목</th>
+                    <th>장르</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>Radiohead - Sulk</td>
+                    <td>Rock</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>Charlie Puth - Left Right Left</td>
+                    <td>Pop</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>Wiz Khalifa - See You Again</td>
+                    <td>Hip-hop</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>Charlie Puth - I Don't Think That I Like Her</td>
+                    <td>Pop</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>Maroon 5 - Memories</td>
+                    <td>Pop</td>
+                </tr>
+                <tr>
+                    <td>06</td>
+                    <td>Charlie Puth - Dangerously</td>
+                    <td>Pop</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="album-footer">
+        <button class="listen-btn">2조 전체 곡 감상하기</button>
+    </footer>
+</body>
+
+</html>
